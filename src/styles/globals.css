@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Inter, 'Source Han Sans SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --radius: 0.5rem;
+  --background: 210 40% 97%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 217 91% 56%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 211 44% 93%;
+  --secondary-foreground: 222 47% 14%;
+  --muted: 212 35% 94%;
+  --muted-foreground: 215 16% 44%;
+  --accent: 199 89% 48%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --border: 214 32% 87%;
+  --input: 214 32% 84%;
+  --ring: 217 91% 56%;
+  --polaris-gold: 43 96% 50%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  background: hsl(var(--background));
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    linear-gradient(rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.045) 1px, transparent 1px),
+    linear-gradient(180deg, #f8fbff 0%, #eef6ff 100%);
+  background-size: 32px 32px, 32px 32px, auto;
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.16);
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
